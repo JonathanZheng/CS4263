@@ -1,0 +1,70 @@
+{
+  "cells": [
+    [
+      "dr",
+      "dlr",
+      "udlr",
+      "udlr",
+      "dr",
+      "dl"
+    ],
+    [
+      "r",
+      "ulr",
+      "ur",
+      "dlr",
+      "r",
+      "dlr"
+    ],
+    [
+      "ur",
+      "dr",
+      "lr",
+      "u",
+      "dr",
+      "ur"
+    ],
+    [
+      "lr",
+      "udlr",
+      "d",
+      "ud",
+      "lr",
+      "u"
+    ],
+    [
+      "ur",
+      "r",
+      "lr",
+      "ur",
+      "udr",
+      "dr"
+    ],
+    [
+      "ur",
+      "udlr",
+      "dl",
+      "ulr",
+      "lr",
+      "dlr"
+    ]
+  ],
+  "cols": 6,
+  "goals": [
+    [
+      0,
+      4
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "movement_cost": 1,
+  "rotation_cost": 1,
+  "rows": 6,
+  "starting_position": [
+    5,
+    2
+  ]
+}

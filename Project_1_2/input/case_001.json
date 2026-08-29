@@ -1,0 +1,28 @@
+{
+  "cells": [
+    [
+      "ud",
+      "l",
+      "r"
+    ],
+    [
+      "udl",
+      "udl",
+      "l"
+    ]
+  ],
+  "cols": 3,
+  "goals": [
+    [
+      1,
+      2
+    ]
+  ],
+  "movement_cost": 1,
+  "rotation_cost": 1,
+  "rows": 2,
+  "starting_position": [
+    1,
+    1
+  ]
+}
