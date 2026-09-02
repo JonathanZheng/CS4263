@@ -94,7 +94,6 @@ def search(problem: dict):
     converting this action path into the exact output required by the project.
     """
     actions, transition, is_goal, action_cost, heuristic = problem["actions"], problem["transition"], problem["is_goal"], problem["action_cost"], problem["heuristic"]
-    dir = [None, (-1, 0), (0, 1), (1, 0), (0, -1), (0,0)]
     visited = set()
     h = []
     counter = 0
