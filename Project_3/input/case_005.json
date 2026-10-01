@@ -1,0 +1,20 @@
+{
+  "cols": 3,
+  "removed_cells": [
+    [
+      2,
+      0
+    ]
+  ],
+  "rows": 3,
+  "starting_positions": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      2
+    ]
+  ]
+}
