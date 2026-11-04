@@ -1,0 +1,53 @@
+{
+  "answer": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "episode": {
+    "reason": "collected_required_gold",
+    "status": "success",
+    "steps": [
+      {
+        "action": null,
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          0
+        ],
+        "percept": {
+          "breeze": true,
+          "glitter": true,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          0,
+          1
+        ],
+        "percept": {
+          "breeze": true,
+          "glitter": true,
+          "is_terminal": true,
+          "stench": false
+        }
+      }
+    ]
+  }
+}

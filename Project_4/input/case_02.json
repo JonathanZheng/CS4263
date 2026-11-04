@@ -1,0 +1,30 @@
+{
+  "config": {
+    "cols": 3,
+    "environment": "simple_wumpus_world",
+    "gold_required": 2,
+    "rows": 3
+  },
+  "world": {
+    "gold": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "pits": [
+      [
+        1,
+        1
+      ]
+    ],
+    "wumpus": [
+      2,
+      2
+    ]
+  }
+}

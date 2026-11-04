@@ -1,0 +1,36 @@
+{
+  "answer": [
+    [
+      1,
+      0
+    ]
+  ],
+  "episode": {
+    "reason": "collected_required_gold",
+    "status": "success",
+    "steps": [
+      {
+        "action": null,
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          0
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": true,
+          "is_terminal": true,
+          "stench": false
+        }
+      }
+    ]
+  }
+}

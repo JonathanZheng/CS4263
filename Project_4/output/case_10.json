@@ -1,0 +1,209 @@
+{
+  "answer": [
+    [
+      2,
+      0
+    ],
+    [
+      3,
+      0
+    ]
+  ],
+  "episode": {
+    "reason": "collected_required_gold",
+    "status": "success",
+    "steps": [
+      {
+        "action": null,
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          0
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          0,
+          1
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          1
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": true
+        }
+      },
+      {
+        "action": [
+          "move",
+          0,
+          2
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          2
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          1,
+          3
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          2,
+          3
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          0,
+          3
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          3,
+          3
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          2,
+          2
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": true
+        }
+      },
+      {
+        "action": [
+          "move",
+          3,
+          2
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": false
+        }
+      },
+      {
+        "action": [
+          "move",
+          3,
+          1
+        ],
+        "percept": {
+          "breeze": true,
+          "glitter": false,
+          "is_terminal": false,
+          "stench": true
+        }
+      },
+      {
+        "action": [
+          "move",
+          2,
+          0
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": true,
+          "is_terminal": false,
+          "stench": true
+        }
+      },
+      {
+        "action": [
+          "move",
+          3,
+          0
+        ],
+        "percept": {
+          "breeze": false,
+          "glitter": true,
+          "is_terminal": true,
+          "stench": false
+        }
+      }
+    ]
+  }
+}
